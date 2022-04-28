@@ -21,3 +21,25 @@ Adds scanline effect to selected object (tag) with locked alpha (or no)
 
 **addGrainEffect(tag:String,grainSize:Float,lumAmount:Float,lockAlpha:Bool=false)**
 * `tag` can be camera object (camHUD, camGame) or other objects.
+
+**addTiltshiftEffect(tag:String,blurAmount:Float,center:Float)**
+
+Adds tiltshift effect on selected object with selecter blur amount and center.
+* `tag` can be camera object (camHUD, camGame) or other objects.
+
+**addVCREffect(tag:String,glitchFactor:Float = 0.0,distortion:Bool=true,perspectiveOn:Bool=true,vignetteMoving:Bool=true)**
+
+Adds VCR effect to selected object (old TVs vibes.)
+* `tag` can be camera object (camHUD, camGame) or other objects.
+
+**createShaders(shaderName:String, ?optimize:Bool = false)**
+
+Creates shader with selected name.
+
+**setShadersToCamera(shaderName:Array<String>, cameraName:String)**
+
+Sets selected shaders to camera.
+
+**clearShadersFromCamera(cameraName:String)**
+
+Clears shaders from selected camera.
