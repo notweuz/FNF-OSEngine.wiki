@@ -21,6 +21,8 @@ The easiest way to do this is by editing my [Example Event script](https://cdn.d
 
 2. Search for the function named triggerEventNote, add a new case using your event's name and code your event's action there.
 
+![](https://user-images.githubusercontent.com/44785097/127798675-d56631da-6fb6-4926-b267-9f5f81ba4d91.png)
+
 ***
 
 # Early Trigger
