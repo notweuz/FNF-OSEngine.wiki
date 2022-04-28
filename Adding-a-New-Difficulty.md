@@ -16,7 +16,9 @@ So... add your new difficulty to it, like this.
 # Files needed
 
 You will need the difficulty image for the Story mode menu, and you're also gonna have to do the Crazy difficulty chart to all songs. Here's my Crazy difficulty image for an example:
+
 ![](https://camo.githubusercontent.com/1ea22eca9f01ec3855944f68a0c907911752d3297168d95fa220c66e7b7f3095/68747470733a2f2f692e696d6775722e636f6d2f6d7661736579592e706e67)
 
 Put this image inside assets/preload/images/menudifficulties/ with it being named crazy.png and we're ready to go! If you've done everything alright, it should be in and working properly!
+
 ![](https://camo.githubusercontent.com/08f1ac31cce64dee8a2672b46056c7645f3259abc0926754950f76aff79b98a2/68747470733a2f2f692e696d6775722e636f6d2f4d447a503150462e706e67)
