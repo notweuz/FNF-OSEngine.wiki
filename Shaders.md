@@ -43,3 +43,8 @@ Sets selected shaders to camera.
 **clearShadersFromCamera(cameraName:String)**
 
 Clears shaders from selected camera.
+
+**addGlitchEffect(tag:String,waveSpeed:Float = 0.1,waveFrq:Float = 0.1,waveAmp:Float = 0.1)**
+
+Adds Glitch effect to selected tag with selected speed and other args.
+* `tag` can be camera object (camHUD, camGame) or other objects.
