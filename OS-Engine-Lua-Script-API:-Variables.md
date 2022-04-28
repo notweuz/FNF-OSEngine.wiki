@@ -2,14 +2,14 @@
 
 ## Variables and Instance functions
 
-**pcUserName()**
+### pcUserName()
 
 Returns PC username (may be innacurate)
 
-**setBotPlayText(value:String)**
+### setBotPlayText(value:String)
 
 Sets selected text as "BOTPLAY".
 
-**setWatermarkText(value:String)**
+### setWatermarkText(value:String)
 
 Sets selected text as watermark (text in left-bottom corner)
