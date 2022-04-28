@@ -48,3 +48,43 @@ Clears shaders from selected camera.
 
 Adds Glitch effect to selected tag with selected speed and other args.
 * `tag` can be camera object (camHUD, camGame) or other objects.
+
+**addPulseEffect(tag:String,waveSpeed:Float = 0.1,waveFrq:Float = 0.1,waveAmp:Float = 0.1)**
+
+Adds Pulse effect to selected tag with selected speed and other args.
+* `tag` can be camera object (camHUD, camGame) or other objects.
+
+**addDistortionEffect(tag:String,waveSpeed:Float = 0.1,waveFrq:Float = 0.1,waveAmp:Float = 0.1)**
+
+Adds Distortion effect to selected tag with selected speed and other args.
+* `tag` can be camera object (camHUD, camGame) or other objects.
+
+**addInvertEffect(tag:String,lockAlpha:Bool=false)**
+
+Adds Color invert effect to selected tag.
+* `tag` can be camera object (camHUD, camGame) or other objects.
+
+**addGreyscaleEffect(tag:String)**
+
+Adds Greyscale effect to selected tag.
+* `tag` can be camera object (camHUD, camGame) or other objects.
+
+**addGrayscaleEffect(tag:String)**
+
+Adds Grayscale effect to selected tag.
+* `tag` can be camera object (camHUD, camGame) or other objects.
+
+**add3DEffect(tag:String,xrotation:Float=0,yrotation:Float=0,zrotation:Float=0,depth:Float=0)**
+
+Adds 3D effect to selected tag with selected args.
+* `tag` can be camera object (camHUD, camGame) or other objects.
+
+**addBloomEffect(tag:String,intensity:Float = 0.35,blurSize:Float=1.0)**
+
+Adds Bloom effect to selected tag with selected blur size and intensity.
+* `tag` can be camera object (camHUD, camGame) or other objects.
+
+**clearEffects(tag:String)**
+
+Clears effects from selecter object
+* `tag` can be camera object (camHUD, camGame) or other objects.
