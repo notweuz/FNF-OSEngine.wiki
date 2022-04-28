@@ -6,9 +6,11 @@ On this Example, i will be adding a new difficulty called "Crazy", all charts fo
 This is probably the easiest part. Our difficulty will be called Crazy, and the chart suffix will be -crazy
 
 Open CoolUtil.hx inside source/, right at the start, you will see this array:
+
 ![](https://camo.githubusercontent.com/9e499bc86685cc0b70b5ffbf09c4467f3430d409b3d9c9e3bf3a619c674335db/68747470733a2f2f692e696d6775722e636f6d2f4e4132614949482e706e67)
 
 So... add your new difficulty to it, like this.
+
 ![](https://camo.githubusercontent.com/da210747de846759ab1ade89e76745cc303c3aeea045a7129bea97b8de5e8cc8/68747470733a2f2f692e696d6775722e636f6d2f4a4d666f4a49302e706e67)
 
 # Files needed
