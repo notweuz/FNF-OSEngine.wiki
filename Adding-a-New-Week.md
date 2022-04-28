@@ -1,8 +1,8 @@
 # Requirements
 
-*   (OPTIONAL) Background for you Week, it is recomended for it to be a 1280x386 PNG file and its name must start with "menu_"
-*     (OPTIONAL) Your Menu character(s)'s .png and .xml files
-*     An image for your week's selectable item
+*  (OPTIONAL) Background for you Week, it is recomended for it to be a 1280x386 PNG file and its name must start with "menu_"
+*  (OPTIONAL) Your Menu character(s)'s .png and .xml files
+*  An image for your week's selectable item
 
 # Opening the Week Editor
 
