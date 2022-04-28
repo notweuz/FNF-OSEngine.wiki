@@ -22,6 +22,5 @@ A: Read this.
 **Q: "How can i create a Custom Credits?"**
 A: create a credits.txt and put it in the mods/data/ or mods/My-Mod/data folder, each line should look like this
 
-name::iconname::description::link::color
-
+`Name::Iconname::Description::Link::Color`
 for a title, just have the name
