@@ -21,3 +21,6 @@ A: create a `credits.txt` and put it in the `mods/data/` or `mods/My-Mod/data` f
 
 `Name::Iconname::Description::Link::Color`
 for a title, just have the name
+
+### Q: "How can i create a Custom Menu Item?"
+A: Read [this](https://github.com/weuz-github/FNF-OSEngine/wiki/Adding-a-Custom-Menu-Item)
