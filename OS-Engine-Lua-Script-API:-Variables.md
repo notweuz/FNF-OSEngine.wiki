@@ -14,6 +14,21 @@ Sets selected text as "BOTPLAY".
 
 Sets selected text as watermark (text in left-bottom corner)
 
+### setRating(ratingindex:Int, ratingname:String)
+
+Sets selected name for selected rating
+Rating indexes:
+0. You Suck
+1. Shit
+2. Bad
+3. Bruh
+4. Meh
+5. Nice
+6. Good
+7. Great
+8. Sick!
+9. Perfect!!!
+
 ## Other Functions
 
 ### openURL(url:String)
