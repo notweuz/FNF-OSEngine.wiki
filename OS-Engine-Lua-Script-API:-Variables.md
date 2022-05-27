@@ -18,6 +18,7 @@ Sets selected text as watermark (text in left-bottom corner)
 
 Sets selected name for selected rating
 Rating indexes:
+
 0. You Suck
 1. Shit
 2. Bad
