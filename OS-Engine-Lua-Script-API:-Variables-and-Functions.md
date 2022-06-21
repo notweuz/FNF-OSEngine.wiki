@@ -6,6 +6,10 @@
 
 Returns PC username (may be innacurate)
 
+### setWindowTitle(name:String)
+
+Will change Window Title name to selected.
+
 ### setBotPlayText(value:String)
 
 Sets selected text as "BOTPLAY".
