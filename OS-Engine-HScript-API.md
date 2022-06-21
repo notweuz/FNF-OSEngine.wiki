@@ -1,3 +1,6 @@
+# What is HScript?
+HScript (Haxe Script) is a scripting engine for a subset of the Haxe language. In OS Engine you can use it like Lua
+
 # HScript: Running a script
 There's only 2 ways how to run hscript files:
 * Adding a .hx file to data/song/
