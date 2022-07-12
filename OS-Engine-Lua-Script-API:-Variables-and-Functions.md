@@ -34,6 +34,12 @@ Rating indexes:
 8. Sick!
 9. Perfect!!!
 
+## Stage/Objects Functions
+
+### setupStageObject(tag:String)
+
+Adds a stage editor object from mod/objects folder
+
 ## Other Functions
 
 ### openURL(url:String)
